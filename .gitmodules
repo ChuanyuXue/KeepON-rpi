@@ -1,4 +1,4 @@
 [submodule "linux-rpi"]
 	path = linux-rpi
-	url = git@github.com:ChuanyuXue/linux-rpi.git
+	url = xxxx
 	branch = rpi-6.14
