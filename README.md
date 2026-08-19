@@ -1,3 +1,5 @@
+
+
 <div style="display:flex;align-items:center;justify-content:space-between;">
 <h1 style="display:inline-block;">KeepON-rpi</h1>
 <img src="https://i.postimg.cc/2STCXFnM/temp-Imageu-Rzj-Bl.avif" width="40" alt="Logo"/>
@@ -30,7 +32,7 @@ make -C /lib/modules/$(uname -r)/build M=$(pwd) modules EXTRA_CFLAGS="-DENABLE_D
 ```
 
 > [!NOTE]
-> You must copy `/drivers/net/ethernet/broadcom/unimac.h` to an upper-level path when compiling as a module.
+> You must copy `/drivers/net/ethernet/broadcom/unimac.h` to the repository root (one level above `src/`) when compiling as a module.
 
 
 After successful installation, you should see the emulated PTP hardware clock (EPHC):
